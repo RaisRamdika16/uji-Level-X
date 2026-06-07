@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="../src/output.css" rel="stylesheet">
+<title>Keranjang</title>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="w-full sticky top-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto p-4 flex items-center justify-between">
+    
+    <!-- Kiri -->
+    <div class="flex items-center ">
+      <h1 class="text-xl font-bold text-gray-700">
+        <a href= "homePage.html"> NexTech </a>
+      </h1>
+    </div>
+
+    <!-- Kanan -->
+    <div class="flex items-center gap-2 ">
+      <a href="/view/keranjang.html" class="text-gray-700 font-medium hover:font-bold transition">
+        Keranjang
+      </a>
+      <p>|</p>
+      <a href="/view/profil.html" class="h-7 w-7 rounded-full overflow-hidden">
+        <image src="https://cdn-icons-png.flaticon.com/128/1144/1144760.png"></image>
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<main class="max-w-7xl mx-auto p-6">
+
+  <h1 class="text-3xl font-bold mb-6">
+    Keranjang
+  </h1>
+
+  <div class="grid lg:grid-cols-3 gap-6">
+
+    <!-- LIST PRODUK -->
+    <div class="lg:col-span-2">
+
+      <div class="bg-white rounded-xl shadow p-4 mb-4">
+        <button
+          onclick="hapusSemua()"
+          class="bg-red-500 text-white px-4 py-2 rounded-lg fot-semibold ">
+          hapus semua
+        </button>
+      </div>
+
+      <div id="cart"></div>
+
+    </div>
+
+    <!-- RINGKASAN -->
+    <div>
+
+      <div class="bg-white rounded-xl shadow p-6 sticky top-24">
+
+        <h2 class="font-bold text-xl mb-4">
+          Ringkasan Belanja
+        </h2>
+
+        <div class="flex justify-between mb-6">
+          <span>Total</span>
+
+          <span class="font-bold text-black text-xl">
+            Rp <span id="totalHarga">0</span>
+          </span>
+        </div>
+
+        <button
+          onclick="checkout()"
+          class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg font-semibold">
+          Checkout
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+<script src="../script/keranjang.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name" : "LENOVO LEGION 5I",
+    "price" : "Rp 28.541.000",
+    "description" : "Lenovo Legion 5i merupakan laptop gaming premium yang dirancang untuk memberikan performa tinggi bagi gamer maupun content creator. Ditenagai oleh prosesor Intel Core i7-14700HX dan kartu grafis NVIDIA GeForce RTX 5060 8GB, laptop ini mampu menjalankan berbagai game AAA dan aplikasi berat dengan lancar. Dukungan RAM 24GB serta layar OLED WQXGA 165Hz menghadirkan pengalaman visual yang tajam, responsif, dan nyaman digunakan untuk bermain game maupun bekerja.",
+    "miniSpec" : "i7-14700HX | RAM 24GB | RTX 5060 ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/491db052245f471f9360efd62c130644~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=a74d0a5d&x-expires=1780841939&x-signature=1r7NsFsKNQcV3up02SG3YN4wcy4%3D&x-signature-webp=1r7NsFsKNQcV3up02SG3YN4wcy4%3D&ect=4g",
+    "category" : "Gaming"
+  },
+  {
+    "id": 2,
+    "name" : "Lenovo Loq 15 ",
+    "price" : "Rp 17.409.000",
+    "description" : "Lenovo LOQ 15 hadir sebagai pilihan laptop gaming yang menawarkan keseimbangan antara performa dan harga. Dengan prosesor Intel Core i5-13450HX, RAM 32GB, dan NVIDIA GeForce RTX 3050 6GB, laptop ini mampu menjalankan berbagai game populer serta kebutuhan produktivitas sehari-hari dengan baik. Desain modern dan sistem pendingin yang efisien membuat Lenovo LOQ 15 cocok digunakan dalam waktu lama tanpa mengurangi kenyamanan pengguna.",
+    "miniSpec" : "I5 13450HX | Ram 32GB | RTX 3050 ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/c31f13c194454c02be667eabafd66596~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863117&x-signature=Wp5JMSyDfEYGYWe02cX8jEjLP2E%3D&x-signature-webp=FuUqE%2B95QruT3RZ9Hcn82OMzKUs%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 3,
+    "name" : "HP VICTUS 15",
+    "price" : "Rp 15.000.000",
+    "description" : "HP Victus 15 merupakan laptop gaming yang menggabungkan performa tangguh dengan desain yang elegan. Dibekali prosesor Intel Core i5-12500H dan NVIDIA GeForce RTX 3050, laptop ini mampu memberikan pengalaman bermain game yang stabil sekaligus mendukung aktivitas multitasking dan produktivitas. Layar berkualitas tinggi dan sistem pendingin yang optimal menjadikan HP Victus 15 pilihan tepat bagi pelajar, mahasiswa, maupun gamer.",
+    "miniSpec" : "i5-12500H | Ram 16GB | RTX 3050 ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/7518efc946a2485985767af9dcf7e733~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863469&x-signature=DtT0H4FlZLrEVrrgZ4tU8Esz72A%3D&x-signature-webp=SNht87Z1g%2BLb9ZkomdlqRQM3cjI%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 4,
+    "name" : "HP VICTUS 15",
+    "price" : "Rp 18.029.000",
+    "description" : "HP Victus 15 dengan prosesor AMD Ryzen 7 8845HS menawarkan performa tinggi untuk berbagai kebutuhan modern. Dipadukan dengan NVIDIA GeForce RTX 4050 6GB dan RAM 16GB, laptop ini mampu menangani game terbaru, editing video, desain grafis, hingga pekerjaan berbasis AI dengan lancar. Desain yang minimalis serta daya tahan yang baik menjadikannya pilihan ideal untuk pengguna yang membutuhkan laptop gaming sekaligus laptop kerja.",
+    "miniSpec" : "R7 8845HS | RAM 16GB | RTX4050",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/5190214899894a15abd8c5fa917bcc50~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863362&x-signature=r9JHlaFBJwbFuhm10dlfvCD1JO8%3D&x-signature-webp=a%2FqxQbkxg24cAEj4e8XyYmks1Pc%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 5,
+    "name" : "ASUS TUF A15",
+    "price" : "Rp 14.829.000",
+    "description" : "ASUS TUF A15 dirancang untuk pengguna yang membutuhkan laptop gaming dengan ketahanan tinggi dan performa yang dapat diandalkan. Menggunakan prosesor AMD Ryzen 7 dan NVIDIA GeForce RTX 3050, laptop ini mampu menjalankan berbagai game dan aplikasi berat dengan baik. Seri TUF juga dikenal dengan konstruksi yang kokoh dan telah melewati berbagai pengujian standar militer, sehingga memberikan rasa aman dan nyaman untuk penggunaan jangka panjang.",
+    "miniSpec" : "R7 170 | RAM 16GB  | RTX 3050",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/9f5bc82887334da4a0b0d6354298406d~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863519&x-signature=nH2%2FOwFvO9UjUvCooGT1w6km5uE%3D&x-signature-webp=ZIkp7CKImuhi1HwumO%2BYhvTLz0A%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 6,
+    "name" : "ASUS EXPERTBOOK ",
+    "price" : "Rp 12.143.000",
+    "description" : "ASUS ExpertBook merupakan laptop produktivitas yang dirancang untuk kebutuhan kerja, kuliah, dan aktivitas bisnis sehari-hari. Ditenagai oleh prosesor AMD Ryzen 5 150 dan RAM 16GB, laptop ini mampu menjalankan berbagai aplikasi perkantoran, meeting online, serta multitasking dengan lancar. Desainnya yang ringan dan elegan membuat ASUS ExpertBook nyaman dibawa bepergian dan cocok untuk pengguna dengan mobilitas tinggi.",
+    "miniSpec" : "R5 150 | RAM 16GB | RADEON  ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/52768365ac894683b2c5502af1e4a239~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863668&x-signature=JDPzxpUBC6tMxX78JgwXDw5Pqgk%3D&x-signature-webp=zbpxR230C4sugNWH8qtfTTLxYuw%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 7,
+    "name" : "ACER SWIFT GO TOUCH",
+    "price" : "Rp 14.683.000",
+    "description" : "ACER Swift Go Touch adalah laptop produktif yang dirancang untuk kebutuhan kerja, kuliah, dan aktivitas bisnis sehari-hari. Ditenagai oleh prosesor Intel Core i5-12500H dan RAM 16GB, laptop ini mampu menjalankan berbagai aplikasi perkantoran, meeting online, serta multitasking dengan lancar. Desainnya yang ringan dan elegan membuat ACER Swift Go Touch nyaman dibawa bepergian dan cocok untuk pengguna dengan mobilitas tinggi.",
+    "miniSpec" : "Ultra 5 125 | RAM 32 | INTEL ARC",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/1941e44bd187419789ac9e48b42eca50~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863892&x-signature=k1Zyal918pWiwyevF3KnNUR6JL4%3D&x-signature-webp=7XjKPCn02%2FgtfajMb8esRNMtC5I%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 8,
+    "name" : "Asus Vivobook S14",
+    "price" : "Rp 14.249.000",
+    "description" : "ASUS Vivobook S14 menawarkan kombinasi desain premium dan performa yang andal untuk kebutuhan produktivitas modern. Dengan prosesor AMD Ryzen 7 260 dan RAM 16GB, laptop ini mampu menjalankan berbagai aplikasi kerja, pembelajaran, hingga hiburan dengan lancar. Layar berkualitas tinggi dan desain tipis membuatnya cocok digunakan baik di rumah, kampus, maupun kantor.",
+    "miniSpec" : "R7 260 | RAM 16GB | RADEON",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/bdd87c3a895941808feddeead9ec1ab6~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863990&x-signature=h4%2FgTjb38drsERHRDzFC0Mfxm8A%3D&x-signature-webp=EdnlY04EmqFm6NHFfZvVu96UT%2Fk%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 9,
+    "name" : "Asus Vivobook 14",
+    "price" : "Rp 14.999.000",
+    "description" : "ASUS Vivobook 14 merupakan laptop serbaguna yang dirancang untuk mendukung aktivitas harian secara optimal. Ditenagai oleh prosesor AMD Ryzen 7 7730U dan RAM 16GB, perangkat ini mampu memberikan performa responsif untuk bekerja, belajar, browsing, maupun menikmati hiburan. Desain yang ringkas dan daya tahan baterai yang baik menjadikannya pilihan ideal untuk pengguna aktif.",
+    "miniSpec" : "R7 7730U | RAM 16GB | RADEON ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/1941e44bd187419789ac9e48b42eca50~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780863892&x-signature=k1Zyal918pWiwyevF3KnNUR6JL4%3D&x-signature-webp=7XjKPCn02%2FgtfajMb8esRNMtC5I%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 10,
+    "name" : "Asus Vivobook Go 14",
+    "price" : "Rp 9.730.710",
+    "description" : "ASUS Vivobook Go 14 hadir sebagai solusi laptop praktis dengan harga terjangkau tanpa mengorbankan performa. Menggunakan prosesor AMD Ryzen 5 7520U dan RAM 16GB, laptop ini mampu menjalankan kebutuhan komputasi sehari-hari seperti mengolah dokumen, mengikuti kelas online, serta menikmati berbagai konten multimedia. Bobot yang ringan dan desain modern membuatnya mudah dibawa ke mana saja.",
+    "miniSpec" : "R5 7520U | RAM 16GB | RADEON ",
+    "image" : "https://images.tokopedia.net/img/cache/700/aphluv/1997/1/1/9acb26258c204e0293e394e60a9d9306~.jpeg.webp",
+    "category" : "Office"
+  },
+  {
+    "id": 11,
+    "name" : "Axioo Hype 5 AMD X6 ",
+    "price" : "Rp 9.206.010",
+    "description" : "Axioo Hype 5 AMD X6 merupakan laptop produktivitas yang dirancang untuk mendukung kebutuhan belajar, bekerja, dan hiburan sehari-hari. Ditenagai oleh prosesor AMD Ryzen 5 6600H dan RAM 16GB, laptop ini menawarkan performa responsif untuk multitasking, pengolahan dokumen, serta aktivitas online. Dengan desain modern dan bobot yang ringan, Axioo Hype 5 AMD X6 menjadi pilihan tepat bagi pelajar, mahasiswa, maupun pekerja kantoran.",
+    "miniSpec" : "R5 6600H | RAM 16GB | RADEON ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/6f198b8cda2b4de4877853ffddbc6ea7~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780864358&x-signature=3%2FSLwZ0grGOUVb108jm6wIDFJ6s%3D&x-signature-webp=Z%2FPvPp481NUCBt3dXvg7umuEkeA%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 12,
+    "name" : "Axioo Hype 5",
+    "price" : "Rp 7.539.000",
+    "description" : "Axioo Hype 5 hadir sebagai laptop serbaguna dengan performa yang andal untuk berbagai kebutuhan harian. Menggunakan prosesor Intel Core i5-1235U, RAM 16GB, dan grafis Intel Iris Xe, perangkat ini mampu menjalankan aplikasi produktivitas, konferensi video, hingga hiburan multimedia dengan lancar. Desain yang elegan dan portabilitas yang tinggi membuat laptop ini nyaman digunakan di mana saja.",
+    "miniSpec" : "I5 1235U | RAM 16GB | INTEL IRIS XE",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/7f79a24911724ea3ac03c6621562306e~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780864491&x-signature=6TAD3SHpNRFose3qvDhNpINt%2BuM%3D&x-signature-webp=2YtZEjtQQeeMO5MrgJ0tUOaCEow%3D",
+    "category" : "Office"
+  },
+  {
+    "id": 13,
+    "name" : "ASUS GAMING V16",
+    "price" : "Rp 18.599.000",
+    "description" : "ASUS Gaming V16 dirancang untuk memberikan pengalaman gaming yang optimal sekaligus mendukung kebutuhan produktivitas modern. Ditenagai oleh Intel Core 5 210H dan NVIDIA GeForce RTX 4050 6GB, laptop ini mampu menjalankan berbagai game populer maupun aplikasi kreatif dengan performa yang stabil. Sistem pendingin yang efisien dan layar berkualitas tinggi menjadikan ASUS Gaming V16 pilihan menarik bagi gamer dan content creator.",
+    "miniSpec" : "CORE 5 210H | RAM 16GB | RTX 4050",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/cc480431aea6469eb2a4e290c7f0cda7~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780864565&x-signature=v0obeADzjiga4yBiqnJknwACrSs%3D&x-signature-webp=leUgogmJlaiyP2C16sKt8muN5iU%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 14,
+    "name" : "Hp HyperX OMEN 15",
+    "price" : "Rp 26.059.000",
+    "description" : "HP HyperX Omen 15 merupakan laptop gaming premium yang menawarkan performa tinggi untuk gamer kompetitif dan profesional. Dibekali prosesor Intel Core i7-14650HX, RAM 24GB, dan NVIDIA GeForce RTX 5060 8GB, perangkat ini mampu menjalankan game AAA terbaru, editing video, rendering, hingga multitasking berat dengan sangat lancar. Desain modern dan sistem pendingin canggih memastikan performa tetap optimal dalam penggunaan intensif.",
+    "miniSpec" : "I7 14650HX | RAM 24GB | RTX5060 8GB",
+    "image" : "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/b638390f7aa648de912ec1a424deba1a~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780864636&x-signature=KKwPnWdWxzkLk3mK%2Bgiq8vw6a3U%3D&x-signature-webp=w2kGzw2YBbTO%2BtAjmch%2Bzb%2B6jes%3D",
+    "category" : "Gaming"
+  },
+  {
+    "id": 15,
+    "name" : "LENOVO LEGION 9I",
+    "price" : "Rp 113.850.000",
+    "description" : "Lenovo Legion 9i adalah laptop gaming flagship yang dirancang untuk menghadirkan performa tanpa kompromi. Menggunakan prosesor Intel Core Ultra 9 275HX, RAM 64GB, dan NVIDIA GeForce RTX 5090 24GB, laptop ini mampu menangani game generasi terbaru pada pengaturan tertinggi, rendering 3D profesional, pengembangan AI, hingga kebutuhan workstation kelas atas. Dipadukan dengan desain premium dan teknologi pendinginan mutakhir, Lenovo Legion 9i menjadi pilihan terbaik bagi pengguna yang menginginkan performa ekstrem dan pengalaman komputasi kelas premium.",
+    "miniSpec" : "ULTRA 9 275HX | RAM 64GB | RTX5090 24GB ",
+    "image" : "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/8305651a672c486cb205bfb2b14f7ebb~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1780864687&x-signature=IWF5XkRKTE3EgN2XzNChs5A%2Bd9s%3D&x-signature-webp=JhDKgrWy3yA2xM7K%2BRgH60mUelg%3D",
+    "category" : "Gaming"
+  }
+]

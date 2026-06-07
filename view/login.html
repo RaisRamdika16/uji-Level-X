@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Project Market</title>
+    <link rel="stylesheet" href="/src/output.css" />
+  </head>
+  <body class="min-h-screen bg-white flex items-center justify-center px-4">
+    
+    <main class="h-100 w-150 flex flex-col justify-center items-center border rounded-lg shadow-lg bg-white border-white">
+      <div class="text-center mb-8">
+        <h1 class="text-3xl font-semibold text-slate-900">Selamat Datang!</h1>
+      </div>
+
+      <form id="loginForm" onsubmit="Login(event)" class="rounded-lg p-6 w-full max-w-sm">
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+          <input
+            id="email" name="email" type="email" required placeholder="email@example.com" class="mt-2 w-full rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200"/></div>
+        <div class="mt-4">
+          <label for="password" class="block text-sm font-medium text-slate-700"> Password</label>
+          <input id="password" name="password" type="password" required placeholder="Masukkan password" class="mt-2 w-full rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200"/></div>
+          <button type="submit" class="w-full rounded-2xl border border-blue-500 bg-blue-500 px-4 py-3 text-white font-semibold transition hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 mt-3">Masuk</button>
+      </form>
+
+      <a href="../view/register.html  " class="mt-1 text-center text-sm text-slate-500">
+        Belum punya akun?
+        <span class="text-blue-500 hover:underline"> Daftar sekarang.</span>
+      </a>
+    </main>
+
+    <script src="../script/user.js"></script>
+  </body>
+</html>
